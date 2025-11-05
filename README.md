@@ -43,7 +43,7 @@ Users should be able to:
 
 ### What I learned
 
-My major learning is usage of @apply and @utility directives and create custom CSS properties
+My major learning is the usage of @apply and utility directives, and creating custom CSS properties.
 
 To see how, you can check code snippets below:
 
@@ -64,9 +64,7 @@ To see how, you can check code snippets below:
   @apply w-full lg:w-[307px] p-12 md:px-20 lg:p-12;
 }
 
-/* Styling for button: Used the @apply directive to inline any existing utility classes into custom CSS.
-   Some of those classes are already exist in Tailwind but font familiy .
-*/
+/* Styling for button: Used the @apply directive to inline any existing utility classes into custom CSS.*/
 @utility btn{
   @apply lexend-tp2;
   @apply transition-colors duration-400;
